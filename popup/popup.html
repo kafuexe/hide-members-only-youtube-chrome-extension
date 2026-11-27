@@ -6,14 +6,22 @@
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <label>
-      Block “Members Only" videos
-
+    <div class="setting-row">
+      <label for="members-toggle">Block “Members Only” videos</label>
       <label class="switch">
-        <input type="checkbox" id="toggle" />
+        <input type="checkbox" id="members-toggle" />
         <span class="slider"></span>
       </label>
-    </label>
+    </div>
+    <div class="setting-row">
+      <label for="playables-toggle">Block YouTube Playables</label>
+      <label class="switch">
+        <input type="checkbox" id="playables-toggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <script src="../scripts/utils.js"></script>
+    <script src="../scripts/main.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

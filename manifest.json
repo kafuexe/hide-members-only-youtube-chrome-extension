@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Members only Blocker",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Hides/removes YouTube recommendations and shelf cards that are marked 'Members only'.",
   "icons": {
     "48": "assets/icons/logo.png"
@@ -10,8 +10,13 @@
   "host_permissions": ["https://www.youtube.com/*"],
   "content_scripts": [
     {
-      "matches": ["*://*.youtube.com/*"],
-      "js": ["scripts/content.js"],
+      "matches": ["https://www.youtube.com/*"],
+      "js": [
+        "scripts/utils.js",
+        "scripts/main.js",
+        "scripts/membersOnlyBlocker.js",
+        "scripts/playablesBlocker.js"
+      ],
       "run_at": "document_idle"
     }
   ],

@@ -3,7 +3,7 @@ body {
   min-width: 200px;
   padding: 10px;
 }
-label {
+.setting-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
